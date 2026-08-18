@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #7bcfd0;
+    color: #111;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #164b8d;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #b7c9e8;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+header h2 {
+    font-size: 25px;
+    margin-top: 5px;
+    color: #ffffff;
+}
+
+
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 25px auto;
+    background-color: white;
+    border-radius: 10px;
+    padding: 35px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+
+.introduccion {
+    margin-bottom: 30px;
+}
+
+.introduccion h2 {
+    color: #3d93b5;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.introduccion .subtitulo {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+.introduccion p {
+    font-size: 17px;
+}
+
+
+.versiculo {
+    display: flex;
+    gap: 25px;
+    border-top: 2px solid #dceff0;
+    padding: 30px 0;
+}
+
+
+.numero {
+    min-width: 65px;
+    height: 65px;
+    background-color: #3d93b5;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+
+.contenido {
+    flex: 1;
+}
+
+.contenido h2 {
+    color: #3d93b5;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.contenido h3 {
+    color: #333;
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.contenido p {
+    font-size: 16px;
+    text-align: justify;
+}
+
+
+footer {
+    background-color: #164b8d;
+    color: white;
+    margin-top: 20px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+footer p {
+    font-size: 18px;
+    font-style: italic;
+}
+
+footer span {
+    display: block;
+    margin-top: 8px;
+    color: #b7d9ee;
+    font-weight: bold;
+}
+
+
+.versiculo {
+    transition: transform 0.2s ease;
+}
+
+.versiculo:hover {
+    transform: translateX(5px);
+}
+
+
+@media (max-width: 700px) {
+
+    header {
+        height: 130px;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header h2 {
+        font-size: 20px;
+    }
+
+    main {
+        width: 94%;
+        padding: 22px;
+        margin-top: 15px;
+    }
+
+    .versiculo {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .numero {
+        min-width: 55px;
+        width: 55px;
+        height: 55px;
+        font-size: 18px;
+    }
+
+    .contenido h2 {
+        font-size: 22px;
+    }
+
+    .contenido h3 {
+        font-size: 17px;
+    }
+
+    .contenido p {
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .introduccion p {
+        font-size: 15px;
+    }
+}
